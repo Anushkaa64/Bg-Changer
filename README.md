@@ -3,4 +3,4 @@ A simple and fun web app that changes the background color of the page with the 
 Learnt basics of frontend.
 
 ## 📸 Preview
-[Live Demo)(https://anushkaa64.github.io/Ng-changer)
+[Live Demo)(https://anushkaa64.github.io/Bg-changer)
